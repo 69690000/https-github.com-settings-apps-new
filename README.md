@@ -1,16 +1,22 @@
-# Introduction to GitHub
+# Portfolio — Uten Srisattaya
 
-<img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
+A single-page personal portfolio built with React and Vite.
 
-Hey @69690000!
+## Run locally
 
-Mona here. I'm done preparing your exercise. Hope you enjoy! 💚
+```bash
+npm install
+npm run dev
+```
 
-Remember, it's self-paced so feel free to take a break! ☕️
+## Edit the content
 
-[![](https://img.shields.io/badge/Go%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/69690000/https-github.com-settings-apps-new/issues/1)
+All copy — name, tagline, about text, projects and skills — lives in
+`src/data/portfolio.js`. Styling is plain CSS in `src/styles.css`; components are
+in `src/components/`.
 
----
+## Build
 
-&copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
-
+```bash
+npm run build
+```

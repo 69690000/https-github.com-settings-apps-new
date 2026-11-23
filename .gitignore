@@ -20,6 +20,12 @@
 *.tar
 *.zip
 
+# Node / Vite #
+######################
+node_modules/
+dist/
+.vite/
+
 # Logs and databases #
 ######################
 *.log
